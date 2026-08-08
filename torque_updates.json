@@ -1,0 +1,22 @@
+[
+  {"pos": 1, "part": "Mutter am Kettenritzel vorn (Live-Update)", "torque": "35 Nm"},
+  {"pos": 2, "part": "Mutter M10x1 am Polrad (Live-Update)", "torque": "20 Nm"},
+  {"pos": 3, "part": "Mutter M6 am Zylinderkopf (Live-Update)", "torque": "7 Nm"},
+  {"pos": 4, "part": "Mutter M10x1 Primärritzel Kurbelwelle", "torque": "20 Nm"},
+  {"pos": 5, "part": "Mutter M12x1,5 am Kupplungspaket", "torque": "25 Nm"},
+  {"pos": 6, "part": "Schrauben M5x12 am Kupplungspaket", "torque": "7 Nm"},
+  {"pos": 7, "part": "Mutter M12x1,5 an Hinterradschwinge / Achsverlängerung", "torque": "35 Nm"},
+  {"pos": 8, "part": "Schrauben M6 am Motor Gehäuse", "torque": "7 Nm"},
+  {"pos": 9, "part": "Mutter M6 am Fußschalthebel", "torque": "16 Nm"},
+  {"pos": 10, "part": "Schraube M8x25 am Kickstarterhebel", "torque": "25 Nm"},
+  {"pos": 11, "part": "Muttern am Schwinglagerbolzen", "torque": "40 Nm"},
+  {"pos": 12, "part": "Zündkerze (Live-Update)", "torque": "30 Nm"},
+  {"pos": 13, "part": "Telegabel alle Schrauben", "torque": "4,9 Nm"},
+  {"pos": 14, "part": "Klemmschrauben der unteren Gabelführung", "torque": "16 Nm"},
+  {"pos": 15, "part": "Klemmschraube M8x40 Steckachse vorn", "torque": "10 Nm"},
+  {"pos": 16, "part": "Schrauben M8 am Fußrastenträger", "torque": "16 Nm"},
+  {"key": "17", "part": "Lagerschraube M8x110 am Fußbremshebel", "torque": "16 Nm"},
+  {"pos": 18, "part": "Schraube zur Obergurt Befestigung", "torque": "16 Nm"},
+  {"pos": 19, "part": "Schraube M8x90 am Kippständer", "torque": "16 Nm"},
+  {"pos": 20, "part": "Schrauben M6x55 Lenkerbefestigung", "torque": "16 Nm"}
+]
