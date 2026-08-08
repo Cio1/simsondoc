@@ -15,7 +15,7 @@
   {"pos": 14, "part": "Klemmschrauben der unteren Gabelführung", "torque": "16 Nm"},
   {"pos": 15, "part": "Klemmschraube M8x40 Steckachse vorn", "torque": "10 Nm"},
   {"pos": 16, "part": "Schrauben M8 am Fußrastenträger", "torque": "16 Nm"},
-  {"key": "17", "part": "Lagerschraube M8x110 am Fußbremshebel", "torque": "16 Nm"},
+  {"pos": "17", "part": "Lagerschraube M8x110 am Fußbremshebel", "torque": "16 Nm"},
   {"pos": 18, "part": "Schraube zur Obergurt Befestigung", "torque": "16 Nm"},
   {"pos": 19, "part": "Schraube M8x90 am Kippständer", "torque": "16 Nm"},
   {"pos": 20, "part": "Schrauben M6x55 Lenkerbefestigung", "torque": "16 Nm"}
